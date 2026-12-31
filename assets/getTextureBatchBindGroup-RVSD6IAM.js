@@ -1,0 +1,1 @@
+import{E as e,s}from"./Geometry-DmzU41sC.js";var n={};function r(r,i,a){let o=0x811c9dc5;for(let e=0;e<i;e++)o^=r[e].uid,o=Math.imul(o,16777619),o>>>=0;return n[o]||function(r,i,a,o){let t={},c=0;for(let s=0;s<o;s++){let n=s<i?r[s]:e.EMPTY.source;t[c++]=n.source,t[c++]=n.style}let l=new s(t);return n[a]=l,l}(r,i,o,a)}export{r as t};
